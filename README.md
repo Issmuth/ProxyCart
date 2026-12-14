@@ -24,7 +24,7 @@ This project was developed as part of the foundation phase of the ALX Software E
 ## Installation
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/yourusername/proxy-cart.git
+   git clone https://github.com/Issmuth/ProxyCart.git
    cd ProxyCart
    
 2. **Install Dependencies:**
